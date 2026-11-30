@@ -1,0 +1,2 @@
+SUBSYSTEM=="video4linux", KERNEL=="video[0-9]*", ATTRS{idVendor}=="04f2", ATTRS{idProduct}=="b83e", ATTR{index}=="0", \
+  RUN+="/usr/bin/v4l2-ctl -d $devnode -c backlight_compensation=1 -c contrast=30"
