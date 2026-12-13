@@ -30,3 +30,9 @@
   required = true
 [pull]
 	rebase = false
+[sendemail]
+	smtpServer = smtp.gmail.com
+	smtpServerPort = 587
+	smtpEncryption = tls
+	smtpUser = x0rzavi@gmail.com
+	confirm = always
