@@ -1,7 +1,6 @@
 842_compress
 842_decompress
 ac97_bus
-acpi_call
 acpi_cpufreq
 acpi_tad
 aead
@@ -141,7 +140,6 @@ rtw88_8821c
 rtw88_8821ce
 rtw88_core
 rtw88_pci
-ryzen_smu
 serio_raw
 serpent_avx2
 serpent_avx_x86_64
@@ -263,5 +261,4 @@ xt_recent
 xt_REDIRECT
 xt_set
 xt_tcpudp
-zenpower
 zram
